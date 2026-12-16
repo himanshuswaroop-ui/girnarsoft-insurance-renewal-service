@@ -1,0 +1,24 @@
+# Node artifact files
+node_modules/
+
+# Build Folder
+dist/
+
+# Log files
+*.log
+
+# VS Code IDE
+.vscode/
+
+package-lock.json
+logs
+
+mocha-report/
+.nyc_output/
+
+.scannerwork
+
+renewal-test-report.html
+.env
+.env.*
+!.env.example

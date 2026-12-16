@@ -1,0 +1,19 @@
+{
+    "diff": true,
+    "extension": ["ts"],
+    "require": ["ts-node/register"],
+    "package": "./package.json",
+    "file": ["./test/app.setup.ts"],
+    "recursive": true,
+    "watch-files": ["./test/**/*.spec.ts"],
+    "slow": 75,
+    "exit": true,
+    "check-leaks": true,
+    "timeout": 10000,
+    "ui": "bdd",
+    "watch-ignore": ["./test/health/"],
+    "reporter": "mochawesome",
+    "reporter-options": [
+        "reportDir=mocha-report"
+    ]
+}

@@ -1,0 +1,11 @@
+# Node artifact files
+node_modules/
+
+# Build Folder
+dist/
+
+# Environemnt Variables
+.env
+
+# constant files
+src/config/constants/constants.ts

@@ -1,0 +1,22 @@
+version: '3.8'
+
+services:
+  main:
+    network_mode: host
+    image: brokerage-renewal-service
+    container_name: brokerage-renewal-service
+    env_file:
+      - .env
+    build:
+      context: .
+      dockerfile: Dockerfile
+      # target: $NODE_ENV
+    # volumes:
+    #   - .:/usr/src/app
+    #   - /usr/src/app/node_modules
+    ports:
+      - $PORT:$PORT
+    # networks:
+    #   - brokerage_renewal_network
+# networks:
+#   brokerage_renewal_network:
